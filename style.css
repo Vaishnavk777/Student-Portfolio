@@ -1,0 +1,99 @@
+/* Update container to fill width and remove border/shadow */
+.portfolio-container {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 0;           /* Remove rounded corners */
+  box-shadow: none;           /* Remove shadow */
+  padding: 30px 40px;         /* Add horizontal padding for breathing room */
+  min-height: 100vh;          /* Optional: make container full viewport height */
+  box-sizing: border-box;
+}
+
+/* Optional: Remove page body padding to align container fully edge-to-edge */
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;              /* makes it circular */
+  background-image: url('vkprofile.jpg');
+  background-size: cover;          /* cover entire div */
+  background-position: center;     /* center the image */
+  background-repeat: no-repeat;
+  border: 3px solid #007acc;       /* optional border */
+  box-shadow: 0 0 10px rgba(0, 122, 204, 0.5); /* optional shadow */
+}
+/* Header */
+.site-header {
+  background-color: #007acc;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.site-title {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d0e7ff;
+}
+
+.site-footer {
+  background-color: #004a99;
+  color: white;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+
+/* Responsive for nav */
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
